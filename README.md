@@ -4,6 +4,14 @@ GolfLab is a personal golf performance tracking and analytics system.
 
 The project is being developed and hosted in conjunction with my personal homelab and is designed to provide a practical application of database design, SQL, Linux, Docker, networking, and data visualization.
 
+## Purpose
+
+GolfLab combines my interest in golf with my interest in information systems, infrastructure, and data analytics.
+
+Rather than simply tracking scores, I want to use my golf performance data to identify trends, evaluate weaknesses, and make decisions about how to improve my game.
+
+The project also serves as a practical homelab project where I can apply concepts including relational database design, SQL, Linux administration, containerization, networking, application deployment, and data visualization.
+
 ## Project Goals
 
 - Track golf rounds and hole performance
@@ -73,3 +81,15 @@ Docker
    +-- Database
    |
    +-- Analytics
+```
+## Documentation
+
+Detailed documentation for the project can be found in the [`docs`](docs/) directory.
+
+- [Architecture](docs/architecture.md)
+- [Database Design](docs/database.md)
+- [Deployment](docs/deployment.md)
+- [Networking](docs/networking.md)
+- [Security](docs/security.md)
+- [Analytics](docs/analytics.md)
+- [Troubleshooting](docs/troubleshooting.md)
